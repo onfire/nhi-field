@@ -161,8 +161,8 @@ class NHIField extends TextField
         // Step 9 - Total the result of steps 3 to 8
         $sum = $calc1 + $calc2 + $calc3 + $calc4 + $calc5 + $calc6;
 
-        // Step 10 - Apply modulus 24 to create a checksum.
-        $divisor = 24;
+        // Step 10 - Apply modulus 23 to create a checksum.
+        $divisor = 23;
         $rest = fmod($sum, $divisor);
 
         // Step 11 - Subtract checksum from 24 to create check digit
